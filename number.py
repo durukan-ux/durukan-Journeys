@@ -1,7 +1,5 @@
-#float tanimlama
-a=5.2
-#integer tanimlama
-b=3
+a = 5.2  # float degisken tanimlama
+b = 3    # integer degisken tanimlama
 
-print(type(a))
-print(type(b))
+print(type(a))  # a degiskeninin turunu yazdirir
+print(type(b))  # b degiskeninin turunu yazdirir
